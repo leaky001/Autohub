@@ -1,5 +1,5 @@
 import React from "react";
-import carData from "../utils/carData";
+import carData from "../utils/CarData";
 import CarCard from "../components/Home/carCard";
 
 const Listings = () => {
