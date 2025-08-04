@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import CarCard from "./CarCard";
+import CarCard from "../common/CarCard";
 import carData from "../../utils/CarData";
 
 const FeaturedCars = () => {

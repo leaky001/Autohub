@@ -1,6 +1,6 @@
 import React from "react";
 import carData from "../utils/CarData";
-import CarCard from "../components/Home/CarCard";
+import CarCard from "../components/common/CarCard";
 
 const Listings = () => {
   return (
